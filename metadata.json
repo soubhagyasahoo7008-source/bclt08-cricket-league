@@ -1,0 +1,6 @@
+{
+  "name": "BCL Cricket League",
+  "description": "Official triennial cricket league portal featuring matches, team squads, player profiles, grand auction desk, player registration, and live seasonal points tables starting from 2029.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
